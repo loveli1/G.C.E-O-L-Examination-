@@ -1,155 +1,151 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:Arial,sans-serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
-body{
-  background:#efefef;
+body {
+  background: #efefef;
 }
 
-.header{
-  background:linear-gradient(to right,#ffffff,#f3d8e6);
-  padding:20px;
-  text-align:center;
-  border-bottom:3px solid #ccc;
+.header {
+  background: linear-gradient(to right, #ffffff, #f3d8e6);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #ccc;
 }
 
-.header h1{
-  color:#1b4f91;
-  font-size:40px;
-  margin-bottom:10px;
+.header h1 {
+  color: #1b4f91;
+  font-size: 40px;
+  margin-bottom: 10px;
 }
 
-.header h2{
-  color:#444;
-  font-size:22px;
+.header h2 {
+  color: #444;
+  font-size: 22px;
 }
 
-.navbar{
-  background:white;
-  padding:12px;
-  display:flex;
-  gap:20px;
-  border-bottom:1px solid #ddd;
-  flex-wrap:wrap;
+.navbar {
+  background: white;
+  padding: 12px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
 }
 
-.navbar a{
-  text-decoration:none;
-  color:#222;
-  font-size:14px;
-  font-weight:bold;
+.navbar a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: bold;
 }
 
-.container{
-  width:90%;
-  margin:30px auto;
-  background:#d9d9d9;
-  padding:30px;
-  border-radius:4px;
+.container {
+  width: 90%;
+  margin: 30px auto;
+  background: #d9d9d9;
+  padding: 30px;
+  border-radius: 4px;
 }
 
-.title{
-  text-align:center;
-  margin-bottom:30px;
-  font-size:30px;
-  color:#333;
-  font-weight:bold;
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 30px;
+  color: #333;
+  font-weight: bold;
 }
 
-.notice{
-  background:yellow;
-  border:5px solid red;
-  padding:20px;
-  margin-bottom:20px;
-  text-align:center;
-  font-size:14px;
-  line-height:1.8;
+.notice {
+  background: yellow;
+  border: 5px solid red;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.8;
 }
 
-.form-box{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-  margin-top:30px;
+.form-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
 }
 
 select,
-input{
-  padding:12px;
-  border:1px solid #aaa;
-  border-radius:3px;
-  font-size:15px;
+input {
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  font-size: 15px;
 }
 
-.buttons{
-  text-align:center;
-  margin-top:30px;
+.buttons {
+  text-align: center;
+  margin-top: 30px;
 }
 
-button{
-  padding:12px 35px;
-  border:none;
-  color:white;
-  font-size:16px;
-  cursor:pointer;
-  margin:10px;
-  border-radius:4px;
+button {
+  padding: 12px 35px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 4px;
 }
 
-.submit-btn{
-  background:royalblue;
+.submit-btn {
+  background: royalblue;
 }
 
-.reset-btn{
-  background:tomato;
+.reset-btn {
+  background: tomato;
 }
 
-.result-box{
-  margin-top:40px;
-  background:white;
-  padding:25px;
-  border-radius:5px;
-  display:none;
+.result-box {
+  margin-top: 40px;
+  background: white;
+  padding: 25px;
+  border-radius: 5px;
+  display: none;
 }
 
-.result-box h2{
-  margin-bottom:20px;
-  color:#1b4f91;
+.result-box h2 {
+  margin-bottom: 20px;
+  color: #1b4f91;
 }
 
-table{
-  width:100%;
-  border-collapse:collapse;
+table {
+  width: 100%;
+  border-collapse: collapse;
 }
 
 table th,
-table td{
-  border:1px solid #ccc;
-  padding:12px;
-  text-align:center;
+table td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
 }
 
-table th{
-  background:#1b4f91;
-  color:white;
+table th {
+  background: #1b4f91;
+  color: white;
 }
 
-.grade{
-  font-weight:bold;
-  font-size:18px;
-}
-
-@media(max-width:768px){
-
-  .header h1{
-    font-size:28px;
+@media(max-width:768px) {
+  .header h1 {
+    font-size: 28px;
   }
 
-  .title{
-    font-size:24px;
+  .title {
+    font-size: 24px;
   }
 
+  .navbar {
+    flex-wrap: wrap;
+  }
 }
