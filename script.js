@@ -1,6 +1,6 @@
 function randomGrade() {
 
-  const grades = ["W", "C", "B", "S", "A"];
+  const grades = ["W", "C", "B", "S", "W"];
 
   return grades[Math.floor(Math.random() * grades.length)];
 }
